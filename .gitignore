@@ -1,0 +1,20 @@
+# Secrets / local config
+.env
+
+# Dumped books (live content — keep out of git)
+dump/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
